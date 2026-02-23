@@ -1,0 +1,9 @@
+[
+  {
+    "id": "R1",
+    "customer_id": "C1",
+    "hotel_id": "H2",
+    "room_id": "202",
+    "status": "active"
+  }
+]

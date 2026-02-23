@@ -1,0 +1,18 @@
+[
+  {
+    "id": "H1",
+    "name": "Hotel Plaza",
+    "rooms": {
+      "101": false,
+      "102": false
+    }
+  },
+  {
+    "id": "H2",
+    "name": "Hotel Norte",
+    "rooms": {
+      "201": false,
+      "202": true
+    }
+  }
+]
